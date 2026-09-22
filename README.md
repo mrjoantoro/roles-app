@@ -1,16 +1,24 @@
-# React + Vite
+# RolesApp
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Demo de **control de acceso basado en roles** (`admin` / `user`) en una SPA con React.
 
-Currently, two official plugins are available:
+## Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Contexto de autenticación con sesión persistida en `localStorage`
+- Rutas protegidas (`ProtectedRoute`) y rutas por rol (`RoleRoute`)
+- Vistas: Inicio de sesión, Dashboard, Área de usuario, Panel de administración y 404
 
-## React Compiler
+## Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [React 19](https://react.dev/) + [Vite](https://vite.dev/)
+- [React Router 7](https://reactrouter.com/)
+- [React Bootstrap](https://react-bootstrap.netlify.app/)
 
-## Expanding the ESLint configuration
+## Cómo ejecutarlo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```
+
+> Es una demo del lado del cliente: el rol se guarda en el navegador, sin backend real de autenticación.
